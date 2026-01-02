@@ -119,6 +119,7 @@ Para dudas sobre el módulo, contactar con el tech lead o el dueño del módulo.
 
 | Versión | Fecha | Cambios | Estado |
 |---------|-------|---------|--------|
-| 2.0.0 | 2024-04-05 | Rediseño de gestión de cupos | En desarrollo |
+| 2.0.0 | 2024-04-05 | [Rediseño de gestión de cupos](./gestion-cupos-v2.md) | En desarrollo |
+
 
 **Versión actual**: 1.2.0
