@@ -123,7 +123,7 @@ Historial de versiones del módulo de Celiaquía.
 
 | Versión | Fecha | Cambios | Estado |
 |---------|-------|---------|--------|
-| 2.0.0 | 2024-04-05 | [Rediseño de gestión de cupos](./v2.0.0.md) | En desarrollo |
+| 2.0.0 | 2026-01-01 | ### v2.0.0 - Rediseño de Gestión de Cupos | En desarrollo |
 
 
 ### v2.0.0 - Rediseño de Gestión de Cupos
