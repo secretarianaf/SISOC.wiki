@@ -92,7 +92,7 @@ El estado **APROBADO** (de coordinación) indica cierre exitoso de Fase 2. A par
 
 ---
 
-## 5. Fase 1 – Adhesión al programa (narrativa completa)
+## 5. Fase 1 – Adhesión al programa 
 
 La Fase 1 inicia con el ingreso del usuario de Subsecretaría a SISOC. El sistema presenta la pantalla de login y el usuario completa sus credenciales. En este punto ocurre una validación determinante: si las credenciales no son válidas, SISOC no permite continuar y mantiene al usuario en el circuito de autenticación. Si las credenciales son válidas, SISOC habilita el dashboard correspondiente, desde el cual el usuario accede al módulo “Ver Para Ser Libres”.
 
@@ -104,7 +104,7 @@ A partir de este punto, la provincia puede ingresar a SISOC con su usuario, acce
 
 ---
 
-## 6. Fase 2 – Coordinación del operativo (narrativa completa)
+## 6. Fase 2 – Coordinación del operativo 
 
 La Fase 2 solo existe si el expediente se encuentra en estado **ACEPTADO**. Al ingresar al expediente, SISOC habilita la sección “Coordinación del Operativo” y registra el cambio de estado **ACEPTADO → EN COORDINACIÓN**. Desde ese momento, el expediente queda en una fase operativa de diseño y validación de itinerario.
 
@@ -124,7 +124,7 @@ El técnico visualiza las observaciones registradas, analiza los pedidos y ajust
 
 ---
 
-## 7. Camino ideal (happy path) de punta a punta
+## 7. Camino ideal  de punta a punta
 
 El camino ideal comienza con un login exitoso del usuario de Subsecretaría. Luego, Subsecretaría inicia adhesión, selecciona provincia y SISOC crea el expediente y genera la carta, cambiando el estado a ENVIADO. La provincia ingresa, acepta la adhesión, SISOC cambia el estado a ACEPTADO y habilita coordinación. El técnico carga itinerario completo, SISOC valida jornadas, el técnico envía a provincia, SISOC cambia a EN VALIDACIÓN, y la provincia aprueba sin observaciones. El expediente queda en APROBADO (coordinación), cerrando la Fase 2.
 
