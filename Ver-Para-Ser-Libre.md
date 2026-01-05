@@ -156,3 +156,4 @@ Asimismo, la existencia explícita de estados habilita permisos contextuales. Po
 
 ![alt](https://www.figma.com/board/RALFJR5bVHHYJ7Q2Ijdfv2/SISOC-VPSL-%E2%80%93-Fase-1-y-2--detalle-t%C3%A9cnico-con-carga-de-observaciones-provinciales-?node-id=0-1&t=F7SgfFAPEE3zEJVe-1)
 
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/board/RALFJR5bVHHYJ7Q2Ijdfv2/SISOC-VPSL-%E2%80%93-Fase-1-y-2--detalle-t%C3%A9cnico-con-carga-de-observaciones-provinciales-?node-id=0-1&embed-host=share" allowfullscreen></iframe>
