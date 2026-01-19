@@ -232,4 +232,4 @@ Este diseño habilita además métricas de tiempo entre etapas, detección de cu
 ---
 
 🔗 **Diagrama interactivo en Figma**
-👉 [https://www.figma.com/board/RALFJR5bVHHYJ7Q2Ijdfv2/SISOC-VPSL-%E2%80%93-Fase-1-y-2--detalle-t%C3%A9cnico-con-carga-de-observaciones-provinciales-?node-id=0-1&t=F7SgfFAPEE3zEJVe-1](https://www.figma.com/board/RALFJR5bVHHYJ7Q2Ijdfv2/SISOC-VPSL-%E2%80%93-Fase-1-y-2--detalle-t%C3%A9cnico-con-carga-de-observaciones-provinciales-?node-id=0-1&t=F7SgfFAPEE3zEJVe-1)
+👉 [https://www.figma.com/board/BrcgPuGWYVwageeEfvY3jx/SISOC-VPSL-%E2%80%93-Fases-1-y-2--Detalle-completo-v3-?node-id=0-1&p=f&t=vtHrc5i3PvfFswpU-0](https://www.figma.com/board/BrcgPuGWYVwageeEfvY3jx/SISOC-VPSL-%E2%80%93-Fases-1-y-2--Detalle-completo-v3-?node-id=0-1&p=f&t=vtHrc5i3PvfFswpU-0)
